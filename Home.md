@@ -10,7 +10,18 @@ Zorg ervoor, dat je voor je deelneemt aan Lowlands, kennis hebt genomen van deze
 
 **_Officiële discord servers_**
 
-Lowlands heeft verschillende discord servers die zijn goed gekeurd door het stadsbestuur deze zijn:
+*Lowlands heeft verschillende discord servers die zijn goed gekeurd door het stadsbestuur deze zijn:*<html><body>
+<!--StartFragment-->
+Server | Beschrijving | Invite link
+-- | -- | --
+Lowlands RolePlay | Main discord server van Lowlands | https://discord.gg/rWpK4AnjTj
+Lowlands Politie | Politie discord server van Lowlands | https://discord.gg/wJh9pz9PUv
+Lowlands Onderwereld | Onderwereld discord server van Lowlands | https://discord.gg/ypM2ccjAp9
+
+<!--EndFragment-->
+</body>
+</html>
+
 
 
 
