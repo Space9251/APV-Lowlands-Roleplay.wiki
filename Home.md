@@ -8,7 +8,7 @@ Zorg ervoor, dat je voor je deelneemt aan Lowlands, kennis hebt genomen van deze
  - Het Wetboek Lowlands bevat alle wetten voor de burgers.
  - Alle overige documenten zijn specifiek bedoeld voor bepaalde zaken (zoals een belastingdocument waar je kan opzoeken hoeveel de autobelasting is).
 
-**_Officiële discord servers_**
+## _Officiële discord servers_ ##
 
 *Lowlands heeft verschillende discord servers die zijn goed gekeurd door het stadsbestuur deze zijn:*<html><body>
 <!--StartFragment-->
