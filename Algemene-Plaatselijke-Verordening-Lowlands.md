@@ -22,10 +22,59 @@ Vastgesteld door | De Mede Beheer
 </html>
 
 
-
 ## Opmerkingen met betrekking tot de verordening ##
 
 **Het Wetboek van Strafrecht, specifiek bedoeld voor Lowlands, wordt hierbij overschreven door deze APV.**
+
+## Algemene Bepalingen ##
+
+### A-1 - Reikwijdte ###
+
+1. Deze Algemene Plaatselijke Verordening, hierna te noemen **APV**, is bedoeld als aanvulling op het Nederlands Recht en heeft betrekking op het eiland, de gemeente en de stad Tedeapolis.
+
+2. De APV biedt een indicatief kader voor eventuele bestraffing in-game (“in RP”), maar is verder 
+bedoeld voor het afhandelen van straffen buiten de RP om.
+
+### A-2 - Geldigheid ###
+
+1. Bij wijzigingen in de wetgeving na het tijdstip waarop het feit is begaan, worden de voor de 
+verdachte meest gunstige bepalingen toegepast.
+
+2. Het is voor een staff-lid niet toegestaan om mee te beslissen over een zaak die betrekking heeft op zichzelf, vrienden en/of familie. 
+Dit om te waarborgen dat een zaak op een eerlijke en rechtvaardige manier wordt behandeld.
+
+3. Indien er tegen staff gelogen wordt en dit met hard bewijs (bijvoorbeeld logbestanden) wordt aangetoond, kan ervoor worden gekozen de straf te verzwaren.
+
+4. Wanneer je meer dan 2 weken wacht om een ticket aan te maken, kom je niet meer in 
+aanmerking om een refund te ontvangen.
+
+### A-3 - Strafbepaling ###
+
+1. De straffen zijn onderverdeeld in de volgende categorieën:
+
+    **- Categorie 1:** Een waarschuwing + 100 uur taakstraf (Maximaal 3 waarschuwingen in 1 
+      maand; hierna volgt een verzwaring naar categorie 2.)
+    - Categorie 2: Een ban van 1 dag + 50 uur taakstraf
+    - Categorie 3: Een ban van 2 dagen + 50 uur taakstraf
+    - Categorie 4: Een ban van 3 dagen + 60 uur taakstraf
+    - Categorie 5: Een ban van 1 week + 80 uur taakstraf
+    - Categorie 6: Een ban van 1 maand + 100 uur taakstraf
+    - Categorie 7: Permanente ban
+    - Categorie 8: Account wipe
+
+2. De straffen van categorie 5, 6 en 7 kunnen preventief worden opgelegd. Er zal dan nader onderzoek worden gedaan om de strafmaat te bepalen.
+
+3. Een staff-lid kan besluiten de strafmaat te verhogen of te verlagen op basis van context, situatie of eerdere overtredingen van de persoon in kwestie. Bij onenigheid over een oordeel kan een ticket worden aangemaakt.
+
+4. Een mondelinge waarschuwing dient in een notitie bij de persoon te worden geregistreerd; anders is deze niet geldig.
+
+5. Het omzeilen van een straf zal resulteren in een straf volgens categorie 7.
+
+6. Bans worden uitgedeeld op basis van de GTA-licentie en het IP-adres. Dit geldt voor alle gebruikers van deze kenmerken.
+Opmerking: Waarschuwingen zijn 3 maanden geldig. Daarna vervallen ze automatisch.
+
+
+
 
 
 
