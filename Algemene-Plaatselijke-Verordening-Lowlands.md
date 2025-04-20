@@ -52,7 +52,7 @@ aanmerking om een refund te ontvangen.
 
 1. De straffen zijn onderverdeeld in de volgende categorieën:
 
-    **- Categorie 1:** Een waarschuwing + 100 uur taakstraf (Maximaal 3 waarschuwingen in 1 
+    - Categorie 1: Een waarschuwing + 100 uur taakstraf (Maximaal 3 waarschuwingen in 1 
       maand; hierna volgt een verzwaring naar categorie 2.)
     - Categorie 2: Een ban van 1 dag + 50 uur taakstraf
     - Categorie 3: Een ban van 2 dagen + 50 uur taakstraf
@@ -71,7 +71,37 @@ aanmerking om een refund te ontvangen.
 5. Het omzeilen van een straf zal resulteren in een straf volgens categorie 7.
 
 6. Bans worden uitgedeeld op basis van de GTA-licentie en het IP-adres. Dit geldt voor alle gebruikers van deze kenmerken.
-Opmerking: Waarschuwingen zijn 3 maanden geldig. Daarna vervallen ze automatisch.
+
+**Opmerking:** *Waarschuwingen zijn 2 maanden geldig. Daarna vervallen ze automatisch.*
+
+
+# Overtredingen - Verstoring openbare orde (RP) #
+
+## Artikel 1 - Fail-RP ##
+
+1. Het is verboden om roleplay van zeer slechte kwaliteit uit te spelen of gedrag te vertonen dat de roleplay verstoort.
+
+→ **Sanctie:** Categorie 1.
+
+Het zogenaamde "counteren" tijdens een politieachtervolging, oftewel het bemoeien met een
+achtervolging van een ander, is niet toegestaan.
+
+**- Uitzondering:** Indien de politie tussenbeide komt in een reeds bestaand conflict, is deze regel niet van toepassing.
+
+→ **Sanctie:** Categorie 2.
+
+## Artikel 2 - Powergamen ##
+
+1. Het is niet toegestaan om opzettelijk de roleplay zodanig te manipuleren dat er een oneerlijke of 
+onrealistische wending aan het verhaal wordt gegeven,
+of om de roleplay van een andere partij zelf in te vullen door middel van onrealistische dwang.
+
+2. Voorbeelden van overtredingen:
+       - Je voertuig in een garage zetten of pakken tijdens een achtervolging om verlies te voorkomen;
+       - Een agent ontvoeren om een signalering te verwijderen of om toegang te krijgen tot politiedossiers (MEOS);
+       - Medewerkers van overheidsdiensten dwingen een bewusteloos persoon te fouilleren, wapens af te nemen of af te geven aan jou of anderen.
+
+**→ Sanctie:** Categorie 1.
 
 
 
