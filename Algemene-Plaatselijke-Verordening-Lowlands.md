@@ -103,6 +103,18 @@ of om de roleplay van een andere partij zelf in te vullen door middel van onreal
 
 **→ Sanctie:** Categorie 1.
 
+## Artikel 3 - Out Of Character ##
+
+Het is te allen tijde verboden om je karakter te "breken". Dit houdt in dat je termen gebruikt die als **Out Of Character (OOC)** worden beschouwd. Ook is het niet toegestaan om /looc verkeerd te gebruiken of te gebruiken voor toxic of zoutige opmerkingen.
+
+2. **Voorbeelden van verkeerd gebruik van** /ooc:
+      -  /ooc waarom vdm je?
+      -  /ooc waarom rdm je?
+      -  /ooc slechte roleplay
+      -  /ooc wat je doet mag niet, ik maak een ticket/report
+
+**→ Sanctie:** Categorie 1.
+
 
 
 
