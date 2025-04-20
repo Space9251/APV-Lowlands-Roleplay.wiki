@@ -105,7 +105,7 @@ of om de roleplay van een andere partij zelf in te vullen door middel van onreal
 
 ## Artikel 3 - Out Of Character ##
 
-Het is te allen tijde verboden om je karakter te "breken". Dit houdt in dat je termen gebruikt die als **Out Of Character (OOC)** worden beschouwd. Ook is het niet toegestaan om /looc verkeerd te gebruiken of te gebruiken voor toxic of zoutige opmerkingen.
+Het is te allen tijde verboden om je karakter te "breken". Dit houdt in dat je termen gebruikt die als **Out Of Character (OOC)** worden beschouwd. Ook is het niet toegestaan om /ooc verkeerd te gebruiken of te gebruiken voor toxic of zoutige opmerkingen.
 
 2. **Voorbeelden van verkeerd gebruik van** /ooc:
       -  /ooc waarom vdm je?
@@ -114,6 +114,15 @@ Het is te allen tijde verboden om je karakter te "breken". Dit houdt in dat je t
       -  /ooc wat je doet mag niet, ik maak een ticket/report
 
 **→ Sanctie:** Categorie 1.
+
+## Artikel 4 - Safezone ##
+
+1. Het is verboden om de **Safezone** te gebruiken om te ontkomen aan illegale activiteiten en/of roleplay.
+
+2. **Voorbeelden van overtredingen binnen een Safezone:**
+        Schade toebrengen, ontvoeren, uitbreken, overvallen, aanrijden of vermoorden van een persoon.
+
+→ Sanctie: Categorie 1.
 
 
 
