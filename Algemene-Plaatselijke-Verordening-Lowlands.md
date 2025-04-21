@@ -115,6 +115,7 @@ Het is te allen tijde verboden om je karakter te "breken". Dit houdt in dat je t
 
 **→ Sanctie:** Categorie 1.
 
+
 ## Artikel 4 - Safezone ##
 
 1. Het is verboden om de **Safezone** te gebruiken om te ontkomen aan illegale activiteiten en/of roleplay.
@@ -122,7 +123,40 @@ Het is te allen tijde verboden om je karakter te "breken". Dit houdt in dat je t
 2. **Voorbeelden van overtredingen binnen een Safezone:**
         Schade toebrengen, ontvoeren, uitbreken, overvallen, aanrijden of vermoorden van een persoon.
 
-→ Sanctie: Categorie 1.
+**→ Sanctie:** Categorie 1.
+
+
+## Artikel 5 - New Life Rule ##
+
+1. Indien een karakter overlijdt, wordt verwacht dat hij/zij/het de laatste roleplay vergeet. Het karakter mag niet terugkeren naar het gebied waar hij/zij/het is overleden. Dit gebied wordt aangeduid met een rode cirkel op de kaart en is verboden terrein gedurende **30 minuten** na het overlijden. Tevens mag het karakter zich niet opnieuw bemoeien met hetzelfde scenario totdat dit volledig is afgerond.
+
+**→ Sanctie:** Categorie 4.
+
+
+## Artikel 6 - RDM (Random Deathmatch) ##
+
+1. Het onnodig mishandelen, vermoorden, uitlokken en/of lastigvallen van anderen zonder
+intentie tot roleplay is verboden. Dit geldt ook voor dieren.
+
+**→ Sanctie:** Categorie 1.
+
+
+## Artikel 7 - No Value of Life (NVOL) ##
+
+
+1. Het is niet toegestaan geen waarde te hechten aan het leven van het karakter dat je speelt. Dit omvat onder andere:
+
+- Wegrijden met een voertuig met een snelheid van minder dan 30 km/u in een levensbedreigende situatie.
+- Wegrennen van een bomvest welke binnen armlengte van jou staat en jijzelf geen wapen in de handen hebt.
+
+**Uitzondering:** Het is **GEEN NVOL** om te vluchten wanneer iemand vanuit een voertuig of motor zijn vuurwapen op je richt.
+
+2. Het overvallen met een mêlee-wapen is toegestaan, zolang het binnen armlengte is en het wapen op het slachtoffer gericht is. Buiten deze omstandigheden is medewerking niet verplicht. Mocht het slachtoffer een vuurwapen hebben, dan is medewerking niet verplicht.
+
+3. Wanneer je in een armored voertuig zit en dit voertuig ramen mist, kapotte ramen heeft of 
+volledig kapot is, is medewerking verplicht.
+
+**→ Sanctie:** Categorie 2.
 
 
 
