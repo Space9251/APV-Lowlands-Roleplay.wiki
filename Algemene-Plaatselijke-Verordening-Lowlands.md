@@ -159,6 +159,88 @@ volledig kapot is, is medewerking verplicht.
 **→ Sanctie:** Categorie 2.
 
 
+## Artikel 8 - ERP (Erotiche Roleplay) ##
+
+1. Het uitvoeren van erotische roleplay (ERP) is ten strengste verboden.
+
+2. **Voorbeelden van ERP:**
+       - Berichten met een erotische tint in /me, /do ; denk daarbij aan het praten over seks en/of geslachtsdelen.
+       - Foutief gebruik van emotes met seksuele ondertoon.
+
+**→ Sanctie:** Categorie 7.
+
+## Artikel 9 - Zelfmoord-RP ##
+
+1. Het uitvoeren van een zelfmoordscenario is niet toegestaan.
+
+   **Uitzondering:** Dit artikel kan alleen worden overschreden met goedkeuring van de staff. Het Bomvest is uitzondering op dit artikel. Hierbij moet wel een roleplay aan vast zitten.
+
+**→ Sanctie:** Categorie 8 en/of 200 maanden celstraf.
+
+
+## Artikel 10 - Meta-gaming ##
+
+1. Het is niet toegestaan om informatie die buiten het karakter is verkregen te gebruiken binnen het spel. Dit omvat alle informatie die jouw karakter niet binnen **FiveM** heeft verkregen.
+
+ - Bij ontsnappingen uit het cellencomplex (Art. 25 APV) moet een medeplichtige videobewijs kunnen overleggen waaruit blijkt dat zij de gevangene hebben waargenomen binnen de stad en aannemelijk konden maken dat deze vastzat.
+
+ **→ Sanctie:** Categorie 1.
+
+2. Het is niet toegestaan externe discords te gebruiken voor roleplay-gerelateerde zaken zonder toestemming van de staff.
+
+       - Eigenaren van deze Discord-servers worden bestraft volgens Categorie 7.
+       - Tijdens voicechats met andere spelers van Lowlands geldt:
+
+       - Streamen is niet toegestaan.
+
+       - Je moet gedeafened en gemute zijn.
+
+       - Het streamen van de main server in een Discord-server is verboden, tenzij expliciet goedgekeurd door de staff.
+
+       - Bij ontsnappingen (Art. 25 APV) geldt hetzelfde videobewijsvereiste als bij lid 1.
+
+       - In calls zitten met je vrienden die geen Lowlands spelen is ook verboden.
+
+       - Het is toegestaan om in Discord via een "ic-bewijs" kanaal, bewijs te delen in Discord. 
+         Dit bewijs moet opgenomen zijn met een bodycam (360   graden), dashcam (voor/achter) en/of telefoon in de hand (360 graden).
+
+**→ Sanctie:** Categorie 1.
+
+## Artikel 11 - Exploits ##
+
+1. Het moedwillig misbruiken van bugs en/of exploits om voordeel te behalen of in-game functionaliteiten te omzeilen, is verboden.
+Dit geldt ongeacht de gebruikte middelen.
+
+**→ Sanctie:** Categorie 7.
+
+
+## Artikel 12 - Cheats ##
+
+1. Het gebruik van software of hulpmiddelen van derden (cheats) om voordeel te behalen in het spel is verboden.
+2. Dit artikel geldt ook voor de Discord-client. Het gebruik van bijvoorbeeld BetterDiscord of soortgelijke clients is niet toegestaan.
+
+**→ Sanctie:** Categorie 7.
+
+## Artikel 13 - (Overheids)kleding ##
+
+1. Bij het aanmaken van je personage moet de kleding worden aangepast. Het is niet toegestaan om met standaard startkleding de server te betreden. Het personage dient een realistische uitstraling te hebben, waarbij de outfit klopt (inclusief armen) en er geen lichaamsdelen ontbreken.
+
+2. De kleding die door de werkgever is verstrekt voor het uitvoeren van het beroep moet gedragen worden.
+
+3. Het dragen van kleding van overheidsbanen door niet-ambtenaren is verboden, tenzij hier een goedgekeurde roleplay door een stafflid aan verbonden is.
+
+4. Officiële Lowlands-kleding, bedoeld voor specifieke groeperingen, mag niet door anderen worden gebruikt of als startkleding worden gekozen, tenzij er een sterke en goedgekeurde roleplay aan verbonden is.
+
+**→ Sanctie:** eerst een mondelinge waarschuwing. Bij het niet aanpassen volgt een straf volgens Categorie 1.
+
+## Artikel 14 - Combatlogging ##
+
+1. Het is verboden de game moedwillig te verlaten tijdens een roleplay zonder geldige reden. Er wordt verwacht dat je binnen **5 minuten** terugkeert.
+
+    Indien je de game wilt verlaten tijdens een roleplay, moet je dit duidelijk maken aan de betrokkenen. Dit kan via /looc of, indien dit niet werkt, via spraak.
+
+→ Sanctie: Categorie 5.
+
 
 
 
