@@ -15,7 +15,7 @@ Kenmerk | Details
 Overheidsorganisatie | Staff der Lowlands
 Officiële naam regeling | Algemene Plaatselijke Verordening Lowlands 
 Citeertitel | Algemene Plaatselijke Verordening Lowlands
-Vastgesteld door | De Mede Beheer | Space
+Vastgesteld door | Space
 
 <!--EndFragment-->
 </body>
