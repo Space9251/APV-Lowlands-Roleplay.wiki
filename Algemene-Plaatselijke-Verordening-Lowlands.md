@@ -239,7 +239,47 @@ Dit geldt ongeacht de gebruikte middelen.
 
     Indien je de game wilt verlaten tijdens een roleplay, moet je dit duidelijk maken aan de betrokkenen. Dit kan via /looc of, indien dit niet werkt, via spraak.
 
-→ Sanctie: Categorie 5.
+→ Sanctie: Categorie 5. 
+
+## Artikel 15 - Talen in de stad ##
+
+1. De voertalen op Lowlands zijn Nederlands en Engels.
+2. Andere talen mogen niet provocerend of beledigend worden gebruikt tijdens roleplay.
+3. Tijdens gesprekken met staff of overheidsfunctionarissen moet Nederlands worden gesproken. Als een persoon geen Nederlands spreekt, moet er iemand aanwezig zijn die namens hem in het Nederlands communiceert.
+
+**→ Sanctie:** Personen die geen Nederlands of Engels spreken, zijn niet welkom op de server. Wanneer er een provocerend of beledigend taalgebruik wordt gebruikt kan dit resulteren sanctie categorie 2.
+
+## Artikel 16 - Gebruik van “/report” ##
+
+1. Het gebruik van /report is bedoeld om overtredingen te melden zonder de roleplay te beïnvloeden of de overtreder op de hoogte te stellen.
+2. Het is verboden om anderen in-game te informeren over een ingediende report. Dit wordt beschouwd als FailRP (OOC gaan in RP).
+3. Het spammen van reports, het maken van onnodige reports, en discussiëren in reports is verboden.
+
+**→ Sanctie:** Categorie 1.
+
+## Artikel 17 - Alt Characters ## 
+
+1. Het is verboden alt-characters aan te maken met de intentie het startbedrag over te zetten naar een ander account. Ook mogen er niet meer dan 3 alt-accounts worden aangemaakt. 
+**→ Sanctie:** Categorie 7.
+
+2. Het aanmaken van een alt-character met de intentie criminele activiteiten te ondernemen is verboden als een van je andere personages een overheidsfunctie bekleedt. 
+**→ Sanctie:** Categorie 7.
+
+3. Hoewel alt-characters toegestaan zijn, is het verboden om alt-accounts te maken of te multiboxen met alt-characters. **→ Sanctie:** Categorie 7/8 (van toepassing op alle alt-accounts).
+
+## Artikel 18 - Voertuighandelaar / Voertuigmeetings ##
+
+1. Een voertuigdealer mag alleen bestaan met goedkeuring van KVK.
+2. Regels voor voertuighandelaren:
+
+     - Maximaal **10 voertuigen** in de “showroom”;
+     - Alleen op een door KVK goedgekeurde locatie;
+     - Officiële vergunningen vereist, ondertekend door een lid van KVK.
+    
+3. Bij voertuigmeetings mogen maximaal **20 voertuigen** aanwezig zijn.
+
+**→ Sanctie:** Categorie 1. De KvK wordt ook geïnformeerd.
+
 
 
 
