@@ -280,6 +280,26 @@ Dit geldt ongeacht de gebruikte middelen.
 
 **→ Sanctie:** Categorie 1. De KvK wordt ook geïnformeerd.
 
+ ## Artikel 19 - Gebruik van voertuigen ##
+
+1. Burgers mogen geen overheidsvoertuigen besturen, tenzij hier een goede reden voor is of toestemming is gegeven door een stafflid. **→ Sanctie:** Categorie 1 
+
+2. Baanvoertuigen mogen niet worden gebruikt voor illegale activiteiten zonder goedkeuring van een stafflid. → Sanctie: Categorie 1.
+Het betreden van gebouwen met voertuigen is verboden. **→ Sanctie:** Categorie 1.
+
+Het gebruik van voertuigen als wapen (VDM) is verboden. Het opzettelijk beuken van stilstaande voertuigen met de intentie om mensen om te laten vallen is ook niet toegestaan. **→ Sanctie:** Categorie 1.
+Pit-manoeuvres: Deze moeten realistisch zijn en mogen niet worden uitgevoerd bij snelheden boven de 130 km/u.
+
+**→ Sanctie:** Categorie 1.
+
+## Artikel 20 - Belediging ##
+
+1. Het gebruik van beledigingen met betrekking tot relevante/hedendaagse ziektes, racistische of ongepaste opmerkingen is verboden op alle door Lowlands erkende platformen.
+
+**→ Sanctie: Eerste overtreding:** Twee weken ban. **Tweede overtreding:** Drie maanden ban. **Derde overtreding:** Permanente ban. 2. Toxic, uitlokkend, haatzaaiend of opruiend gedrag is niet toegestaan.
+
+**→ Sanctie:** Categorie 7.
+
 
 
 
