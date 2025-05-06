@@ -300,6 +300,29 @@ Pit-manoeuvres: Deze moeten realistisch zijn en mogen niet worden uitgevoerd bij
 
 **→ Sanctie:** Categorie 7.
 
+## Artikel 21 - Overvallen & Oplichten ##
+
+1. Het overvallen of oplichten van personen is alleen toegestaan wanneer zij bezig zijn met criminele activiteiten.
+
+      **-** Uitzondering: Bij gebruik van alle soorten wapens mag er altijd worden overvallen.
+
+2. De volgende situaties zijn verboden voor overvallen/oplichten:
+   Bankgeld of loodsen;
+    Acties in safezones;
+    Overheidsvoorwerpen;
+     Het dwingen van iemand om een huis leeg te roven;
+     Nieuwe spelers;
+     Voertuigen (alleen legaal te koop met legaal geld).
+
+Het is de verantwoordelijkheid van de koper om te controleren of aanpassingen (zoals tunes) op een voertuig aanwezig zijn bij overdracht.
+Counteren van een overval/gijzeling is verboden zodra politie/KMAR ter plaatse is.
+Uitzondering: Als de crimineel de politie/KMAR is kwijtgeraakt en een nieuw scenario start, mag er wel worden gecounterd.
+Wapens, drugs, en gijzelingen in appartementen zijn verboden.
+Na een overval/oplichting mag je het slachtoffer niet vermoorden, zelfs niet om de gebeurtenis te laten vergeten.
+GPS afnemen is niet toegestaan wanneer je fouilleert op comminucatiemiddelen.
+
+**→ Sanctie:** categorie 1.
+
 
 
 
