@@ -14,8 +14,9 @@ Zorg ervoor, dat je voor je deelneemt aan Lowlands, kennis hebt genomen van deze
 <!--StartFragment-->
 Server | Beschrijving | Invite link
 -- | -- | --
-Lowlands RolePlay | Main discord server van Lowlands | https://discord.gg/rWpK4AnjTj
+Lowlands RolePlay | Main discord server van Lowlands | https://discord.com/invite/lowlandsroleplay
 Lowlands Politie | Politie discord server van Lowlands | https://discord.gg/wJh9pz9PUv
+Lowlands OverheidsDiensten | Overheidsdiensten discord server van Lowlands | https://discord.gg/Q5yqwUzVvs
 Lowlands Onderwereld | Onderwereld discord server van Lowlands | https://discord.gg/ypM2ccjAp9
 
 <!--EndFragment-->
