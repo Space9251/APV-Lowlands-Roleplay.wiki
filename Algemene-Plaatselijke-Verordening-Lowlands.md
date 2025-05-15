@@ -304,7 +304,7 @@ Pit-manoeuvres: Deze moeten realistisch zijn en mogen niet worden uitgevoerd bij
 
 1. Het overvallen of oplichten van personen is alleen toegestaan wanneer zij bezig zijn met criminele activiteiten.
 
-      **-** Uitzondering: Bij gebruik van alle soorten wapens mag er altijd worden overvallen.
+      - Uitzondering: Bij gebruik van alle soorten wapens mag er altijd worden overvallen.
 
 2. De volgende situaties zijn verboden voor overvallen/oplichten:
    Bankgeld of loodsen;
@@ -323,6 +323,20 @@ GPS afnemen is niet toegestaan wanneer je fouilleert op comminucatiemiddelen.
 
 **→ Sanctie:** categorie 1.
 
+
+## Artikel 22 - Gedrag van Ambtenaren ##
+
+**Onder ambtenaar wordt verstaan spelers die één van de volgende banen uitvoeren, zoals weergegeven in het F10-menu:**
+
+    - **Politie**
+    - **Ambulance**
+    - **Pechhulp**
+ 
+1. Voor een ambtenaar is het niet toegestaan zich bezig te houden met illegale bezigheden
+
+2. Het is niet toegestaan om door de politie in beslag genomen objecten door te handelen naar spelers. Dit geldt ook voor andere overheidsobjecten en informatie verkregen tijdens de carrière bij een overheidsdienst, ook na ontslag. Uitzondering: Politie- of KMAR-medewerkers met een speciale vergunning mogen hun wapens buiten dienst behouden.
+
+**→ Sanctie:** categorie 6.
 
 
 
